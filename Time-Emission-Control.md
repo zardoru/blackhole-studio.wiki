@@ -1,5 +1,6 @@
 Time emission controls how long cycles last, and when cycles begin. Blackhole offers several models to make this task as painless as possible. Suggestions are always welcome for more time input modes.  
-Start time and End time parameters convert osu! timestamps to milliseconds. Start Time always marks where the effect starts. That way, you can reuse other parameters if they're consistent.
+
+Start time and End time parameters convert osu! timestamps to milliseconds. Start Time always marks where the effect starts. That way, you can reuse other parameters if they're consistent.  
 
 Unless noted, all cycles are _contiguous_ - the end of the section inmediately leads to the start of the next one.
 
