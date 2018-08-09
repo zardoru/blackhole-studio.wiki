@@ -1,4 +1,8 @@
-The divisor control section allows you to decide how you want to divide each cycle. See below for more details.
+The divisor control section allows you to decide how you want to divide each cycle. 
+
+When "Include divisor at the end of last cycle" is checked, the last cycle of your effect will include an extra call to the SV function with fraction 1. It's useful to restore the song's 1x and such. 
+
+See below for more details.
 
 Fixed
 =====
