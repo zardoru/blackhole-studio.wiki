@@ -18,7 +18,7 @@ Beats calculate the span of the cycle by using a bpm and the number of beats at 
 
 Note times (Fixed duration)
 =====
-This mode uses a fixed time span (like duration) but every cycle begins at the pasted note data. Useful if you want to make effects like teleporters that follow notes with rhythms that are not equidistant.
+This mode uses a fixed time span (like duration) but every cycle begins at the distinct times of the pasted note data. Useful if you want to make effects like teleporters that follow notes with rhythms that are not equidistant.
 
 Note times (Varied duration)
 =====
